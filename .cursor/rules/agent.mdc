@@ -1,0 +1,14 @@
+---
+description: Agent conventions for LangChain + LangGraph
+globs: agent/**/*.py
+alwaysApply: false
+---
+
+# Agent rules
+
+- Stack: LangChain + LangGraph + Langfuse tracing
+- Every tool wrapped with @observe() from langfuse
+- Tools → agent/tools/ (one file per tool)
+- Log per call: tool_name, input, output, latency_ms, tokens_in, tokens_out, error
+- Use LiteLLM for all LLM calls (never call APIs directly)
+- Agent state in agent/state.py as TypedDict

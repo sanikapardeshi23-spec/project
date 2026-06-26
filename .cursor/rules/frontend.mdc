@@ -1,0 +1,16 @@
+---
+description: Frontend conventions for Next.js App Router
+globs: frontend/**/*.{ts,tsx}
+alwaysApply: false
+---
+
+# Frontend rules
+
+- Stack: Next.js 14 App Router + TypeScript + Tailwind + shadcn/ui
+- Components → frontend/components/
+- Pages → frontend/app/
+- Server Components by default
+- State: Zustand for global state
+- Data fetching: SWR for client side
+- All API calls through frontend/lib/api.ts
+- API URL from NEXT_PUBLIC_API_URL env var only

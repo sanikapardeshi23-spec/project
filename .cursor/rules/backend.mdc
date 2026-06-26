@@ -1,0 +1,18 @@
+---
+description: Backend conventions for FastAPI + Supabase
+globs: backend/**/*.py
+alwaysApply: false
+---
+
+# Backend rules
+
+- Stack: FastAPI + Python 3.11
+- Use async/await for all endpoints
+- All endpoints go in backend/routers/
+- Use Pydantic v2 for request/response models
+- Every response must include a trace_id field
+- Database: Supabase via supabase-py
+- Logging: structured JSON only, never print()
+- Env vars: python-dotenv, never hardcode secrets
+- Run: uvicorn main:app --reload
+- Test: pytest tests/
